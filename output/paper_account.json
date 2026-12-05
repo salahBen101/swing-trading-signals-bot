@@ -1,7 +1,7 @@
 {
   "started": "2026-08-15",
   "start_equity": 50000.0,
-  "cash": 20357.0,
+  "cash": 16832.0,
   "positions": [
     {
       "ticker": "AVGO",
@@ -3977,6 +3977,94 @@
           21.0
         ]
       ]
+    },
+    {
+      "ticker": "MSFT",
+      "sector": "tech",
+      "tier": "retrospective",
+      "opened": "2026-12-04",
+      "entry_spot": 450.0,
+      "entry_rsi2": 1.743328516632559,
+      "expiry": "2027-01-15",
+      "strike": 450.0,
+      "dte_at_entry": 42,
+      "contracts": 1,
+      "entry_ask": 22.25,
+      "entry_spread_pct": 3.1963470319634673,
+      "entry_delta": 0.5413195609308433,
+      "cost": 2225.0,
+      "feat": {
+        "rsi2": 1.743328516632559,
+        "above_200": 0.6444039922276268,
+        "below_5": -4.51171525260865,
+        "vol20": 1.6496928331897611,
+        "ret5": -8.694330034058195,
+        "off_high": -19.035622547076848,
+        "breadth": 2.0,
+        "mkt_above_200": -0.8942672839338917
+      },
+      "ml_score": -11.760815746932954,
+      "status": "OPEN",
+      "last_spot": 450.0,
+      "last_mid": 21.9,
+      "last_bid": 21.55,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-04",
+          450.0,
+          21.9
+        ]
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "tech",
+      "tier": "retrospective",
+      "opened": "2026-12-04",
+      "entry_spot": 345.8699951171875,
+      "entry_rsi2": 4.615078598363013,
+      "expiry": "2026-12-31",
+      "strike": 340.0,
+      "dte_at_entry": 27,
+      "contracts": 1,
+      "entry_ask": 13.0,
+      "entry_spread_pct": 3.9215686274509802,
+      "entry_delta": 0.6261204483397336,
+      "cost": 1300.0,
+      "feat": {
+        "rsi2": 4.615078598363013,
+        "above_200": 12.650209609871066,
+        "below_5": -1.1155861593363237,
+        "vol20": 1.1844741918697241,
+        "ret5": -3.533779529697012,
+        "off_high": -3.533779529697012,
+        "breadth": 2.0,
+        "mkt_above_200": -0.8942672839338917
+      },
+      "ml_score": -17.05325097880405,
+      "status": "OPEN",
+      "last_spot": 345.8699951171875,
+      "last_mid": 12.75,
+      "last_bid": 12.5,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-04",
+          345.8699951171875,
+          12.75
+        ]
+      ]
     }
   ],
   "equity": [
@@ -4426,6 +4514,13 @@
       "equity": 20357.0,
       "cash": 20357.0,
       "open": 0,
+      "realised": -29643.0
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 20297.0,
+      "cash": 16832.0,
+      "open": 2,
       "realised": -29643.0
     }
   ],
