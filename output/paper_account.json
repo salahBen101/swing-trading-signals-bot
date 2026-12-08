@@ -1,7 +1,7 @@
 {
   "started": "2026-08-15",
   "start_equity": 50000.0,
-  "cash": 16832.0,
+  "cash": 18372.0,
   "positions": [
     {
       "ticker": "AVGO",
@@ -4005,10 +4005,10 @@
       },
       "ml_score": -11.760815746932954,
       "status": "OPEN",
-      "last_spot": 450.0,
-      "last_mid": 21.9,
-      "last_bid": 21.55,
-      "days_held": 0,
+      "last_spot": 458.57000732421875,
+      "last_mid": 27.45,
+      "last_bid": 27.45,
+      "days_held": 1,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4019,6 +4019,11 @@
           "2026-12-04",
           450.0,
           21.9
+        ],
+        [
+          "2026-12-07",
+          458.57000732421875,
+          27.45
         ]
       ]
     },
@@ -4048,21 +4053,26 @@
         "mkt_above_200": -0.8942672839338917
       },
       "ml_score": -17.05325097880405,
-      "status": "OPEN",
-      "last_spot": 345.8699951171875,
-      "last_mid": 12.75,
-      "last_bid": 12.5,
-      "days_held": 0,
-      "exit_date": null,
-      "exit_bid": null,
-      "exit_reason": null,
-      "proceeds": 0.0,
+      "status": "CLOSED",
+      "last_spot": 349.4599914550781,
+      "last_mid": 15.4,
+      "last_bid": 15.4,
+      "days_held": 1,
+      "exit_date": "2026-12-07",
+      "exit_bid": 15.4,
+      "exit_reason": "RSI(2) 66.3 > 65",
+      "proceeds": 1540.0,
       "stale": false,
       "marks": [
         [
           "2026-12-04",
           345.8699951171875,
           12.75
+        ],
+        [
+          "2026-12-07",
+          349.4599914550781,
+          15.4
         ]
       ]
     }
@@ -4522,6 +4532,13 @@
       "cash": 16832.0,
       "open": 2,
       "realised": -29643.0
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 21117.0,
+      "cash": 18372.0,
+      "open": 1,
+      "realised": -29403.0
     }
   ],
   "missed": [
@@ -4698,6 +4715,16 @@
     {
       "date": "2026-11-20",
       "ticker": "ABNB",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "BLK",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "XLY",
       "why": "no contract in budget"
     }
   ],
