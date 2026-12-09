@@ -1,7 +1,7 @@
 {
   "started": "2026-08-15",
   "start_equity": 50000.0,
-  "cash": 18372.0,
+  "cash": 22300.0,
   "positions": [
     {
       "ticker": "AVGO",
@@ -4004,15 +4004,15 @@
         "mkt_above_200": -0.8942672839338917
       },
       "ml_score": -11.760815746932954,
-      "status": "OPEN",
-      "last_spot": 458.57000732421875,
-      "last_mid": 27.45,
-      "last_bid": 27.45,
-      "days_held": 1,
-      "exit_date": null,
-      "exit_bid": null,
-      "exit_reason": null,
-      "proceeds": 0.0,
+      "status": "CLOSED",
+      "last_spot": 476.8800048828125,
+      "last_mid": 39.28,
+      "last_bid": 39.28,
+      "days_held": 2,
+      "exit_date": "2026-12-08",
+      "exit_bid": 39.28,
+      "exit_reason": "RSI(2) 79.2 > 65",
+      "proceeds": 3928.0,
       "stale": false,
       "marks": [
         [
@@ -4024,6 +4024,11 @@
           "2026-12-07",
           458.57000732421875,
           27.45
+        ],
+        [
+          "2026-12-08",
+          476.8800048828125,
+          39.28
         ]
       ]
     },
@@ -4539,6 +4544,13 @@
       "cash": 18372.0,
       "open": 1,
       "realised": -29403.0
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 22300.0,
+      "cash": 22300.0,
+      "open": 0,
+      "realised": -27700.0
     }
   ],
   "missed": [
@@ -4726,8 +4738,13 @@
       "date": "2026-12-07",
       "ticker": "XLY",
       "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "XLY",
+      "why": "no contract in budget"
     }
   ],
   "migrated_from": "paper_options_state.json",
-  "ml_verdict": "trained on 55 trades, but only 11 were scored live - too few to judge it yet"
+  "ml_verdict": "trained on 56 trades, but only 12 were scored live - too few to judge it yet"
 }
