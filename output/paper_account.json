@@ -4551,6 +4551,13 @@
       "cash": 22300.0,
       "open": 0,
       "realised": -27700.0
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 22300.0,
+      "cash": 22300.0,
+      "open": 0,
+      "realised": -27700.0
     }
   ],
   "missed": [
@@ -4743,8 +4750,13 @@
       "date": "2026-12-08",
       "ticker": "XLY",
       "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "XLY",
+      "why": "no contract in budget"
     }
   ],
   "migrated_from": "paper_options_state.json",
-  "ml_verdict": "trained on 56 trades, but only 12 were scored live - too few to judge it yet"
+  "ml_verdict": "trained on 57 trades, but only 13 were scored live - too few to judge it yet"
 }
