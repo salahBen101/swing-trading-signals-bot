@@ -4558,6 +4558,13 @@
       "cash": 22300.0,
       "open": 0,
       "realised": -27700.0
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 22300.0,
+      "cash": 22300.0,
+      "open": 0,
+      "realised": -27700.0
     }
   ],
   "missed": [
@@ -4754,6 +4761,31 @@
     {
       "date": "2026-12-09",
       "ticker": "XLY",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "XLF",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "PYPL",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "BLK",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "XLV",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "XLP",
       "why": "no contract in budget"
     }
   ],
