@@ -4108,10 +4108,10 @@
       },
       "ml_score": 41.47055221847389,
       "status": "OPEN",
-      "last_spot": 54.310001373291016,
-      "last_mid": 3.75,
-      "last_bid": 3.5,
-      "days_held": 0,
+      "last_spot": 53.65999984741211,
+      "last_mid": 2.68,
+      "last_bid": 2.68,
+      "days_held": 1,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4122,6 +4122,11 @@
           "2026-12-11",
           54.310001373291016,
           3.75
+        ],
+        [
+          "2026-12-14",
+          53.65999984741211,
+          2.68
         ]
       ]
     },
@@ -4152,10 +4157,10 @@
       },
       "ml_score": -14.502569863164611,
       "status": "OPEN",
-      "last_spot": 560.719970703125,
-      "last_mid": 19.725,
-      "last_bid": 18.45,
-      "days_held": 0,
+      "last_spot": 561.3800048828125,
+      "last_mid": 14.95,
+      "last_bid": 14.95,
+      "days_held": 1,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4166,6 +4171,11 @@
           "2026-12-11",
           560.719970703125,
           19.725
+        ],
+        [
+          "2026-12-14",
+          561.3800048828125,
+          14.95
         ]
       ]
     }
@@ -4660,6 +4670,13 @@
       "cash": 17800.0,
       "open": 2,
       "realised": -27700.0
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 20903.0,
+      "cash": 17800.0,
+      "open": 2,
+      "realised": -27700.0
     }
   ],
   "missed": [
@@ -4900,6 +4917,41 @@
     },
     {
       "date": "2026-12-11",
+      "ticker": "XLP",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "CB",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "PGR",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "MA",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "XLV",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "AAPL",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "SPGI",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-14",
       "ticker": "XLP",
       "why": "no contract in budget"
     }
