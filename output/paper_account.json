@@ -1,7 +1,7 @@
 {
   "started": "2026-08-15",
   "start_equity": 50000.0,
-  "cash": 17800.0,
+  "cash": 4005.0,
   "positions": [
     {
       "ticker": "AVGO",
@@ -4108,10 +4108,10 @@
       },
       "ml_score": 41.47055221847389,
       "status": "OPEN",
-      "last_spot": 53.65999984741211,
-      "last_mid": 2.68,
-      "last_bid": 2.68,
-      "days_held": 1,
+      "last_spot": 52.810001373291016,
+      "last_mid": 2.69,
+      "last_bid": 2.48,
+      "days_held": 2,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4127,6 +4127,11 @@
           "2026-12-14",
           53.65999984741211,
           2.68
+        ],
+        [
+          "2026-12-15",
+          52.810001373291016,
+          2.69
         ]
       ]
     },
@@ -4157,10 +4162,10 @@
       },
       "ml_score": -14.502569863164611,
       "status": "OPEN",
-      "last_spot": 561.3800048828125,
-      "last_mid": 14.95,
-      "last_bid": 14.95,
-      "days_held": 1,
+      "last_spot": 554.25,
+      "last_mid": 16.9,
+      "last_bid": 16.75,
+      "days_held": 2,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4176,6 +4181,275 @@
           "2026-12-14",
           561.3800048828125,
           14.95
+        ],
+        [
+          "2026-12-15",
+          554.25,
+          16.9
+        ]
+      ]
+    },
+    {
+      "ticker": "MA",
+      "sector": "financials",
+      "tier": "retrospective",
+      "opened": "2026-12-15",
+      "entry_spot": 639.8800048828125,
+      "entry_rsi2": 1.048793612739189,
+      "expiry": "2027-01-15",
+      "strike": 640.0,
+      "dte_at_entry": 30,
+      "contracts": 1,
+      "entry_ask": 20.5,
+      "entry_spread_pct": 8.651399491094145,
+      "entry_delta": 0.5336039799568378,
+      "cost": 2050.0,
+      "feat": {
+        "rsi2": 1.048793612739189,
+        "above_200": 15.196203519144014,
+        "below_5": -2.986750916734915,
+        "vol20": 1.4345120145652752,
+        "ret5": -5.543006391649419,
+        "off_high": -5.543006391649419,
+        "breadth": 8.0,
+        "mkt_above_200": -6.368598541524806
+      },
+      "ml_score": 37.17238236221571,
+      "status": "OPEN",
+      "last_spot": 639.8800048828125,
+      "last_mid": 19.65,
+      "last_bid": 18.8,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-15",
+          639.8800048828125,
+          19.65
+        ]
+      ]
+    },
+    {
+      "ticker": "CB",
+      "sector": "financials",
+      "tier": "retrospective",
+      "opened": "2026-12-15",
+      "entry_spot": 349.1099853515625,
+      "entry_rsi2": 0.6560977424213661,
+      "expiry": "2027-01-15",
+      "strike": 330.0,
+      "dte_at_entry": 30,
+      "contracts": 1,
+      "entry_ask": 24.1,
+      "entry_spread_pct": 14.222222222222236,
+      "entry_delta": 0.7522884639204963,
+      "cost": 2410.0,
+      "feat": {
+        "rsi2": 0.6560977424213661,
+        "above_200": 2.1133542097666824,
+        "below_5": -2.9554550177520067,
+        "vol20": 1.175038127667786,
+        "ret5": -7.8695294383132275,
+        "off_high": -8.43737241154261,
+        "breadth": 8.0,
+        "mkt_above_200": -6.368598541524806
+      },
+      "ml_score": 36.21859424631959,
+      "status": "OPEN",
+      "last_spot": 349.1099853515625,
+      "last_mid": 22.5,
+      "last_bid": 20.9,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-15",
+          349.1099853515625,
+          22.5
+        ]
+      ]
+    },
+    {
+      "ticker": "XLP",
+      "sector": "cons ETF",
+      "tier": "retrospective",
+      "opened": "2026-12-15",
+      "entry_spot": 87.9000015258789,
+      "entry_rsi2": 0.5855933233544874,
+      "expiry": "2027-01-15",
+      "strike": 85.0,
+      "dte_at_entry": 30,
+      "contracts": 7,
+      "entry_ask": 3.35,
+      "entry_spread_pct": 13.375796178343947,
+      "entry_delta": 0.7893355230020416,
+      "cost": 2345.0,
+      "feat": {
+        "rsi2": 0.5855933233544874,
+        "above_200": 3.13657385086783,
+        "below_5": -1.7942928215552434,
+        "vol20": 0.9526693573996124,
+        "ret5": -4.43574873032132,
+        "off_high": -5.157529956363128,
+        "breadth": 8.0,
+        "mkt_above_200": -6.368598541524806
+      },
+      "ml_score": 19.024066039957496,
+      "status": "OPEN",
+      "last_spot": 87.9000015258789,
+      "last_mid": 3.14,
+      "last_bid": 2.93,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-15",
+          87.9000015258789,
+          3.14
+        ]
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "tech",
+      "tier": "retrospective",
+      "opened": "2026-12-15",
+      "entry_spot": 327.67999267578125,
+      "entry_rsi2": 1.9374890374825782,
+      "expiry": "2027-01-15",
+      "strike": 310.0,
+      "dte_at_entry": 30,
+      "contracts": 1,
+      "entry_ask": 22.5,
+      "entry_spread_pct": 4.778156996587033,
+      "entry_delta": 0.7420270863682521,
+      "cost": 2250.0,
+      "feat": {
+        "rsi2": 1.9374890374825782,
+        "above_200": 5.8342530938168435,
+        "below_5": -3.2078938322165573,
+        "vol20": 1.2718341427434035,
+        "ret5": -7.448099428436472,
+        "off_high": -8.60713313261221,
+        "breadth": 8.0,
+        "mkt_above_200": -6.368598541524806
+      },
+      "ml_score": -5.389824103138095,
+      "status": "OPEN",
+      "last_spot": 327.67999267578125,
+      "last_mid": 21.975,
+      "last_bid": 21.45,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-15",
+          327.67999267578125,
+          21.975
+        ]
+      ]
+    },
+    {
+      "ticker": "V",
+      "sector": "financials",
+      "tier": "retrospective",
+      "opened": "2026-12-15",
+      "entry_spot": 417.05999755859375,
+      "entry_rsi2": 2.3775636085916005,
+      "expiry": "2027-01-15",
+      "strike": 400.0,
+      "dte_at_entry": 30,
+      "contracts": 1,
+      "entry_ask": 25.0,
+      "entry_spread_pct": 1.2072434607645903,
+      "entry_delta": 0.7235352569361551,
+      "cost": 2500.0,
+      "feat": {
+        "rsi2": 2.3775636085916005,
+        "above_200": 16.562226761476452,
+        "below_5": -2.800437076560036,
+        "vol20": 1.5328090083821342,
+        "ret5": -4.665463598682862,
+        "off_high": -5.15328017811405,
+        "breadth": 8.0,
+        "mkt_above_200": -6.368598541524806
+      },
+      "ml_score": -7.402597255584216,
+      "status": "OPEN",
+      "last_spot": 417.05999755859375,
+      "last_mid": 24.85,
+      "last_bid": 24.7,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-15",
+          417.05999755859375,
+          24.85
+        ]
+      ]
+    },
+    {
+      "ticker": "ACN",
+      "sector": "tech",
+      "tier": "retrospective",
+      "opened": "2026-12-15",
+      "entry_spot": 227.77999877929688,
+      "entry_rsi2": 2.4456744839416444,
+      "expiry": "2027-01-15",
+      "strike": 230.0,
+      "dte_at_entry": 30,
+      "contracts": 2,
+      "entry_ask": 11.2,
+      "entry_spread_pct": 13.33333333333332,
+      "entry_delta": 0.5176842345588838,
+      "cost": 2240.0,
+      "feat": {
+        "rsi2": 2.4456744839416444,
+        "above_200": 18.873286750039586,
+        "below_5": -3.841607584808604,
+        "vol20": 3.2441684465063085,
+        "ret5": -9.593172638105063,
+        "off_high": -21.057741722554034,
+        "breadth": 8.0,
+        "mkt_above_200": -6.368598541524806
+      },
+      "ml_score": -11.167290951617296,
+      "status": "OPEN",
+      "last_spot": 227.77999877929688,
+      "last_mid": 10.5,
+      "last_bid": 9.8,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_bid": null,
+      "exit_reason": null,
+      "proceeds": 0.0,
+      "stale": false,
+      "marks": [
+        [
+          "2026-12-15",
+          227.77999877929688,
+          10.5
         ]
       ]
     }
@@ -4677,6 +4951,13 @@
       "cash": 17800.0,
       "open": 2,
       "realised": -27700.0
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 20504.5,
+      "cash": 4005.0,
+      "open": 8,
+      "realised": -27700.0
     }
   ],
   "missed": [
@@ -4953,6 +5234,16 @@
     {
       "date": "2026-12-14",
       "ticker": "XLP",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "SPGI",
+      "why": "no contract in budget"
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "XLV",
       "why": "no contract in budget"
     }
   ],
