@@ -1,7 +1,7 @@
 {
   "started": "2026-08-15",
   "start_equity": 50000.0,
-  "cash": 4005.0,
+  "cash": 13165.0,
   "positions": [
     {
       "ticker": "AVGO",
@@ -4107,15 +4107,15 @@
         "mkt_above_200": -4.0861370355406486
       },
       "ml_score": 41.47055221847389,
-      "status": "OPEN",
-      "last_spot": 52.810001373291016,
-      "last_mid": 2.69,
-      "last_bid": 2.48,
-      "days_held": 2,
-      "exit_date": null,
-      "exit_bid": null,
-      "exit_reason": null,
-      "proceeds": 0.0,
+      "status": "CLOSED",
+      "last_spot": 54.25,
+      "last_mid": 3.65,
+      "last_bid": 3.3,
+      "days_held": 4,
+      "exit_date": "2026-12-17",
+      "exit_bid": 3.3,
+      "exit_reason": "RSI(2) 77.4 > 65",
+      "proceeds": 1980.0,
       "stale": false,
       "marks": [
         [
@@ -4132,6 +4132,11 @@
           "2026-12-15",
           52.810001373291016,
           2.69
+        ],
+        [
+          "2026-12-17",
+          54.25,
+          3.65
         ]
       ]
     },
@@ -4161,15 +4166,15 @@
         "mkt_above_200": -4.0861370355406486
       },
       "ml_score": -14.502569863164611,
-      "status": "OPEN",
-      "last_spot": 554.25,
-      "last_mid": 16.9,
-      "last_bid": 16.75,
-      "days_held": 2,
-      "exit_date": null,
-      "exit_bid": null,
-      "exit_reason": null,
-      "proceeds": 0.0,
+      "status": "CLOSED",
+      "last_spot": 566.6199951171875,
+      "last_mid": 22.025,
+      "last_bid": 20.65,
+      "days_held": 4,
+      "exit_date": "2026-12-17",
+      "exit_bid": 20.65,
+      "exit_reason": "RSI(2) 81.9 > 65",
+      "proceeds": 2065.0,
       "stale": false,
       "marks": [
         [
@@ -4186,6 +4191,11 @@
           "2026-12-15",
           554.25,
           16.9
+        ],
+        [
+          "2026-12-17",
+          566.6199951171875,
+          22.025
         ]
       ]
     },
@@ -4216,10 +4226,10 @@
       },
       "ml_score": 37.17238236221571,
       "status": "OPEN",
-      "last_spot": 639.8800048828125,
-      "last_mid": 19.65,
-      "last_bid": 18.8,
-      "days_held": 0,
+      "last_spot": 645.77001953125,
+      "last_mid": 20.15,
+      "last_bid": 18.4,
+      "days_held": 2,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4230,6 +4240,11 @@
           "2026-12-15",
           639.8800048828125,
           19.65
+        ],
+        [
+          "2026-12-17",
+          645.77001953125,
+          20.15
         ]
       ]
     },
@@ -4259,21 +4274,26 @@
         "mkt_above_200": -6.368598541524806
       },
       "ml_score": 36.21859424631959,
-      "status": "OPEN",
-      "last_spot": 349.1099853515625,
-      "last_mid": 22.5,
-      "last_bid": 20.9,
-      "days_held": 0,
-      "exit_date": null,
-      "exit_bid": null,
-      "exit_reason": null,
-      "proceeds": 0.0,
+      "status": "CLOSED",
+      "last_spot": 352.82000732421875,
+      "last_mid": 25.45,
+      "last_bid": 24.2,
+      "days_held": 2,
+      "exit_date": "2026-12-17",
+      "exit_bid": 24.2,
+      "exit_reason": "close > 5-day SMA",
+      "proceeds": 2420.0,
       "stale": false,
       "marks": [
         [
           "2026-12-15",
           349.1099853515625,
           22.5
+        ],
+        [
+          "2026-12-17",
+          352.82000732421875,
+          25.45
         ]
       ]
     },
@@ -4304,10 +4324,10 @@
       },
       "ml_score": 19.024066039957496,
       "status": "OPEN",
-      "last_spot": 87.9000015258789,
-      "last_mid": 3.14,
-      "last_bid": 2.93,
-      "days_held": 0,
+      "last_spot": 88.0199966430664,
+      "last_mid": 3.245,
+      "last_bid": 2.59,
+      "days_held": 2,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4318,6 +4338,11 @@
           "2026-12-15",
           87.9000015258789,
           3.14
+        ],
+        [
+          "2026-12-17",
+          88.0199966430664,
+          3.245
         ]
       ]
     },
@@ -4348,10 +4373,10 @@
       },
       "ml_score": -5.389824103138095,
       "status": "OPEN",
-      "last_spot": 327.67999267578125,
-      "last_mid": 21.975,
-      "last_bid": 21.45,
-      "days_held": 0,
+      "last_spot": 328.7300109863281,
+      "last_mid": 22.375,
+      "last_bid": 21.75,
+      "days_held": 2,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4362,6 +4387,11 @@
           "2026-12-15",
           327.67999267578125,
           21.975
+        ],
+        [
+          "2026-12-17",
+          328.7300109863281,
+          22.375
         ]
       ]
     },
@@ -4391,21 +4421,26 @@
         "mkt_above_200": -6.368598541524806
       },
       "ml_score": -7.402597255584216,
-      "status": "OPEN",
-      "last_spot": 417.05999755859375,
-      "last_mid": 24.85,
-      "last_bid": 24.7,
-      "days_held": 0,
-      "exit_date": null,
-      "exit_bid": null,
-      "exit_reason": null,
-      "proceeds": 0.0,
+      "status": "CLOSED",
+      "last_spot": 423.6400146484375,
+      "last_mid": 27.875,
+      "last_bid": 26.95,
+      "days_held": 2,
+      "exit_date": "2026-12-17",
+      "exit_bid": 26.95,
+      "exit_reason": "close > 5-day SMA",
+      "proceeds": 2695.0,
       "stale": false,
       "marks": [
         [
           "2026-12-15",
           417.05999755859375,
           24.85
+        ],
+        [
+          "2026-12-17",
+          423.6400146484375,
+          27.875
         ]
       ]
     },
@@ -4436,10 +4471,10 @@
       },
       "ml_score": -11.167290951617296,
       "status": "OPEN",
-      "last_spot": 227.77999877929688,
-      "last_mid": 10.5,
-      "last_bid": 9.8,
-      "days_held": 0,
+      "last_spot": 213.97999572753906,
+      "last_mid": 4.800000000000001,
+      "last_bid": 4.2,
+      "days_held": 2,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4450,6 +4485,11 @@
           "2026-12-15",
           227.77999877929688,
           10.5
+        ],
+        [
+          "2026-12-17",
+          213.97999572753906,
+          4.800000000000001
         ]
       ]
     }
@@ -4958,6 +4998,13 @@
       "cash": 4005.0,
       "open": 8,
       "realised": -27700.0
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 20649.0,
+      "cash": 13165.0,
+      "open": 4,
+      "realised": -27950.0
     }
   ],
   "missed": [
