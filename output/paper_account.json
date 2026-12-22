@@ -4486,10 +4486,10 @@
       },
       "ml_score": -11.167290951617296,
       "status": "OPEN",
-      "last_spot": 222.14999389648438,
-      "last_mid": 6.4,
-      "last_bid": 5.4,
-      "days_held": 3,
+      "last_spot": 218.7100067138672,
+      "last_mid": 5.25,
+      "last_bid": 3.8,
+      "days_held": 4,
       "exit_date": null,
       "exit_bid": null,
       "exit_reason": null,
@@ -4510,6 +4510,11 @@
           "2026-12-18",
           222.14999389648438,
           6.4
+        ],
+        [
+          "2026-12-21",
+          218.7100067138672,
+          5.25
         ]
       ]
     }
@@ -5032,6 +5037,13 @@
       "cash": 20715.0,
       "open": 1,
       "realised": -27045.0
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 21765.0,
+      "cash": 20715.0,
+      "open": 1,
+      "realised": -27045.0
     }
   ],
   "missed": [
@@ -5322,5 +5334,5 @@
     }
   ],
   "migrated_from": "paper_options_state.json",
-  "ml_verdict": "trained on 61 trades, but only 17 were scored live - too few to judge it yet"
+  "ml_verdict": "trained on 64 trades. On 20 it scored live: top half returned +14.5%, bottom half -4.2% (ADDING VALUE)"
 }
