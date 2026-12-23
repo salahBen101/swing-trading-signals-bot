@@ -4487,8 +4487,8 @@
       "ml_score": -11.167290951617296,
       "status": "OPEN",
       "last_spot": 218.7100067138672,
-      "last_mid": 5.25,
-      "last_bid": 3.8,
+      "last_mid": 5.8,
+      "last_bid": 5.0,
       "days_held": 4,
       "exit_date": null,
       "exit_bid": null,
@@ -5040,7 +5040,7 @@
     },
     {
       "date": "2026-12-21",
-      "equity": 21765.0,
+      "equity": 21875.0,
       "cash": 20715.0,
       "open": 1,
       "realised": -27045.0
