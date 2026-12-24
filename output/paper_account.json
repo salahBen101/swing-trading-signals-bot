@@ -1,7 +1,7 @@
 {
   "started": "2026-08-15",
   "start_equity": 50000.0,
-  "cash": 20715.0,
+  "cash": 21735.0,
   "positions": [
     {
       "ticker": "AVGO",
@@ -4485,15 +4485,15 @@
         "mkt_above_200": -6.368598541524806
       },
       "ml_score": -11.167290951617296,
-      "status": "OPEN",
-      "last_spot": 218.7100067138672,
-      "last_mid": 5.8,
-      "last_bid": 5.0,
-      "days_held": 4,
-      "exit_date": null,
-      "exit_bid": null,
-      "exit_reason": null,
-      "proceeds": 0.0,
+      "status": "CLOSED",
+      "last_spot": 223.75,
+      "last_mid": 5.85,
+      "last_bid": 5.1,
+      "days_held": 5,
+      "exit_date": "2026-12-22",
+      "exit_bid": 5.1,
+      "exit_reason": "RSI(2) 68.0 > 65",
+      "proceeds": 1019.9999999999999,
       "stale": false,
       "marks": [
         [
@@ -4515,6 +4515,11 @@
           "2026-12-21",
           218.7100067138672,
           5.25
+        ],
+        [
+          "2026-12-22",
+          223.75,
+          5.85
         ]
       ]
     }
@@ -5044,6 +5049,13 @@
       "cash": 20715.0,
       "open": 1,
       "realised": -27045.0
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 21735.0,
+      "cash": 21735.0,
+      "open": 0,
+      "realised": -28265.0
     }
   ],
   "missed": [
