@@ -5056,6 +5056,13 @@
       "cash": 21735.0,
       "open": 0,
       "realised": -28265.0
+    },
+    {
+      "date": "2026-12-23",
+      "equity": 21735.0,
+      "cash": 21735.0,
+      "open": 0,
+      "realised": -28265.0
     }
   ],
   "missed": [
@@ -5346,5 +5353,5 @@
     }
   ],
   "migrated_from": "paper_options_state.json",
-  "ml_verdict": "trained on 64 trades. On 20 it scored live: top half returned +14.5%, bottom half -4.2% (ADDING VALUE)"
+  "ml_verdict": "trained on 65 trades. On 21 it scored live: top half returned +8.2%, bottom half -4.2% (ADDING VALUE)"
 }
